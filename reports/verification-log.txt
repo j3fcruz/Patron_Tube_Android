@@ -1,0 +1,104 @@
+== Rust core ==
+
+running 18 tests
+..................
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+== Kotlin compile (core + nativecore + ui/paging + models + tests) ==
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45957 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+== JVM unit tests ==
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45957 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+PASS  ApiKeyFormatTest.acceptsWellFormedKey
+PASS  ApiKeyFormatTest.maskNeverRevealsMiddle
+PASS  ApiKeyFormatTest.normalizesWhitespaceAndQuotes
+PASS  ApiKeyFormatTest.rejectsEmptyWrongPrefixTruncatedAndOverlong
+PASS  NetworkPolicyTest.backoffIsBounded
+PASS  NetworkPolicyTest.dedupCoalescesConcurrentIdenticalRequests
+PASS  NetworkPolicyTest.dedupPropagatesErrorsToWaiters
+PASS  NetworkPolicyTest.dedupWaiterRerunsWhenOwnerCancelled
+PASS  NetworkPolicyTest.honoursShortRetryAfterAndSucceeds
+PASS  NetworkPolicyTest.neverRetriesQuotaAuthOrClientErrors
+PASS  NetworkPolicyTest.rateLimiterAllowsBurstThenWaits
+PASS  NetworkPolicyTest.retriesTransientFailuresUpToMax
+PASS  NetworkPolicyTest.ttlCacheExpiresAndEvicts
+PASS  NoAdsPolicyTest.manifest requests only the audited permissions and removes advertising ones
+PASS  NoAdsPolicyTest.no advertising or tracking SDK is referenced anywhere in the project
+PASS  PagerTest.appendsPagesDeduplicatesAndStops
+PASS  PagerTest.emptyResultIsDistinctFromFailure
+PASS  PagerTest.failureCopyOffersTheRightAction
+PASS  PagerTest.failureThenRetryResumesFromSamePage
+PASS  PagerTest.repeatedTokenDoesNotLoopForever
+PASS  PlaybackIsolationTest.acceptsLocalDocumentsAndAuthorizedHttps
+PASS  PlaybackIsolationTest.failsClosedWhenNativeCoreUnavailable
+PASS  PlaybackIsolationTest.independentMediaToStringDoesNotLeakUri
+PASS  PlaybackIsolationTest.invalidVideoIdsAreRejected
+PASS  PlaybackIsolationTest.rejectsUnsafeSchemesAndUrls
+PASS  PlaybackIsolationTest.rejectsYouTubeSubtitleSource
+PASS  PlaybackIsolationTest.routerSendsEachKindToItsOwnProvider
+PASS  PlaybackIsolationTest.youtubeHostsNeverBecomeIndependentMedia
+PASS  PlaybackIsolationTest.youtubeProviderHasNoBackgroundOfflineOrPip
+PASS  PlayerDisplayModeTest.back first restores standard from expanded and fullscreen, otherwise leaves
+PASS  PlayerDisplayModeTest.compact portrait is shorter than standard
+PASS  PlayerDisplayModeTest.every mode has a way to change size back
+PASS  PlayerDisplayModeTest.expanded fills the screen, hides surrounding content, keeps system bars and offers restore
+PASS  PlayerDisplayModeTest.fullscreen hides system bars, locks landscape and still offers an exit control
+PASS  PlayerDisplayModeTest.labels are the user-facing names
+PASS  PlayerDisplayModeTest.landscape non-fullscreen modes all use the whole window with a control strip
+PASS  PlayerDisplayModeTest.only fullscreen hides system bars and only fullscreen locks orientation
+PASS  PlayerDisplayModeTest.standard portrait is 16 by 9 with top bar and info
+PASS  QuotaTrackerTest.persistsAndRestoresSameDayOnly
+PASS  QuotaTrackerTest.reservesUntilBudgetThenDenies
+PASS  QuotaTrackerTest.resetsAtPacificMidnight
+PASS  QuotaTrackerTest.serverExhaustionBlocksUntilReset
+PASS  RetentionAndFormatTest.formatsCounts
+PASS  RetentionAndFormatTest.formatsDurations
+PASS  RetentionAndFormatTest.formatsPublishedDate
+PASS  RetentionAndFormatTest.metadataExpiresAfterThirtyDays
+PASS  RetentionAndFormatTest.refreshWindowPrecedesExpiry
+PASS  ScopePolicyTest.avoidsSecondConsentWhenManageAlreadyGranted
+PASS  ScopePolicyTest.everyOperationDeclaresScopeMatchingItsAuthLevel
+PASS  ScopePolicyTest.manageSatisfiesReadButNotViceVersa
+PASS  YouTubeErrorMapperTest.malformedBodiesAreSafe
+PASS  YouTubeErrorMapperTest.mapsQuotaRateAuthAndConfig
+PASS  YouTubeErrorMapperTest.mapsResourceErrors
+PASS  YouTubeErrorMapperTest.parsesGoogleErrorEnvelope
+PASS  YouTubeErrorMapperTest.parsesV2StyleDetails
+PASS  YouTubeErrorMapperTest.retryAfterIsClamped
+
+56 passed, 0 failed
+== JNI contract ==
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=45957 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+PASS  native library loads
+PASS  core version reported
+PASS  extract id from share text
+PASS  reject spoofed userinfo link
+PASS  bare id valid
+PASS  bare id invalid
+PASS  unicode input safe
+PASS  youtube host
+PASS  non-youtube host
+PASS  duration PT1H2M3S
+PASS  duration invalid -> null
+PASS  normalize query
+PASS  query key
+PASS  sniff mp4
+PASS  sniff zip rejected
+PASS  sniff empty
+PASS  sniff large buffer bounded
+PASS  oversized string rejected
+PASS  guard blocks googlevideo via native
+PASS  guard allows archive.org via native
+PASS  missing lib: unavailable
+PASS  missing lib: host check fails closed
+PASS  missing lib: no id extraction
+PASS  missing lib: guard refuses
+
+24 passed, 0 failed

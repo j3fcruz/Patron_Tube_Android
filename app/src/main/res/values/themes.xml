@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window-level theme only; all UI is Compose Material 3 (ui/theme). -->
+    <style name="Theme.PatronHubDevsTube" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="window_background">#FFF7F9FC</color>
+    <color name="ic_launcher_background">#FF0D1423</color>
+</resources>

@@ -1,0 +1,28 @@
+[package]
+name = "tube-core"
+version = "1.0.0"
+edition = "2021"
+publish = false
+license = "Proprietary"
+description = "PatronHubDevs Tube deterministic core: input parsing and classification (no I/O, no networking)."
+
+[lib]
+name = "tube_core"
+# cdylib -> libtube_core.so for Android (JNI); rlib -> host unit tests.
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+# Enables the JNI bridge. The Android Gradle build always passes --features android.
+android = ["dep:jni"]
+
+[dependencies]
+jni = { version = "0.21", default-features = false, optional = true }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = "symbols"
+# Panics are caught at the JNI boundary with catch_unwind; keep unwinding enabled.
+panic = "unwind"

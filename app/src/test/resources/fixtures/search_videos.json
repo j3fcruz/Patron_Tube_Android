@@ -1,0 +1,42 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "x",
+  "nextPageToken": "CBkQAA",
+  "regionCode": "PH",
+  "pageInfo": { "totalResults": 1000000, "resultsPerPage": 25 },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "id": { "kind": "youtube#video", "videoId": "dQw4w9WgXcQ" },
+      "snippet": {
+        "publishedAt": "2009-10-25T06:57:33Z",
+        "channelId": "UCuAXFkgsw1L7xaCfnd5JJOw",
+        "title": "Fixture video",
+        "description": "d",
+        "thumbnails": {
+          "default": { "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/default.jpg", "width": 120, "height": 90 },
+          "medium": { "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg", "width": 320, "height": 180 },
+          "high": { "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg", "width": 480, "height": 360 }
+        },
+        "channelTitle": "Fixture channel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2009-10-25T06:57:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "id": { "kind": "youtube#channel", "channelId": "UCuAXFkgsw1L7xaCfnd5JJOw" },
+      "snippet": { "title": "Fixture channel", "channelTitle": "Fixture channel", "description": "c", "thumbnails": {} }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "id": { "kind": "youtube#playlist", "playlistId": "PLx0sYbCqOb8TBPRdmBHs5Iftvv9TPboYG" },
+      "snippet": { "title": "Fixture playlist", "channelTitle": "Fixture channel", "thumbnails": { "default": { "url": "http://insecure.example/t.jpg" } } }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "id": { "kind": "youtube#video", "videoId": "BAD" },
+      "snippet": { "title": "Invalid id must be dropped" }
+    }
+  ]
+}
